@@ -1,57 +1,43 @@
-# Team Alum — Digital Marketing Agency Portfolio
+# Team Alum Digital Marketing Sample
 
-A modern, responsive portfolio website for **Team Alum**, a digital marketing agency specializing in social media growth and brand promotion.
+Responsive digital marketing agency landing page template built with HTML5 and CSS3.
 
-## 🚀 Features
+**Live Demo:** [https://sudarshandev-llm.github.io/digital-marketing-portfolio/](https://sudarshandev-llm.github.io/digital-marketing-portfolio/)
 
-- **9 fully designed sections** — Hero, About, Services, Benefits, Requirement Form, Portfolio, Testimonials, FAQ, Contact
-- **Dark mode support** — Toggleable theme persisted to localStorage
-- **Animated counters** — Stats animate on scroll
-- **Staggered reveal animations** — Cards fade in sequentially
-- **Typing effect** — Hero tagline types itself on load
-- **Floating particles** — Subtle background motion in hero
-- **Gradient shifts** — Dynamic color transitions on stats banner
-- **Fully responsive** — Mobile, tablet, and desktop layouts
-- **SEO optimized** — Meta tags, Open Graph, semantic HTML
-- **Marketing requirement form** — Detailed submission form with checkboxes for platforms, content types, and goals
-- **Contact section** — Email, phone, and direct Gmail link
+> **Screenshot:** _Add a screenshot of the template here._
 
-## 🛠 Tech Stack
+---
 
-- **HTML5** — Semantic structure
-- **CSS3** — Custom properties, Flexbox, Grid, Keyframe animations
-- **Vanilla JavaScript** — Intersection Observer, theme toggle, form handling, animated counters
-- **Font Awesome 6** — Icons
-- **Google Fonts (Inter)** — Typography
+## Features
 
-## 🎨 Color Palette
+- Agency landing page layout with About, Services, Portfolio, Testimonials, and Contact sections.
+- Fully static, responsive HTML/CSS template with zero build step.
+- *Note: Placeholder/sample copy inside `index.html` (including sample brand counts and contact details) should be reviewed and replaced before production use.*
 
-| Color  | Hex       |
-| ------ | --------- |
-| Blue   | `#2563eb` |
-| Orange | `#f97316` |
-| White  | `#ffffff` |
+## Tech Stack
 
-## 📁 Project Structure
+- HTML5, CSS3, GitHub Pages
 
-```
-team-alum/
-├── index.html   # Complete single-page website
-├── README.md    # Project documentation
-└── LICENSE      # MIT License
+## System Architecture
+
+Single static HTML file (`index.html`) with embedded styling and layout sections.
+
+## Getting Started
+
+Open `index.html` directly or serve locally:
+
+```bash
+python -m http.server 8000
 ```
 
-## 🧑‍💼 Team
+## What I Learned
 
-- **Co-Founder:** Sudarshan Sunil Hadmode
-- **Startup Founder:** Soham Arvind Takale
-- **Server Lead:** Kaustubh Mudpe
+_To be added by Sudarshan Hadmode._
 
-## 📬 Contact
+## Credits
 
-- **Email:** sudarshan.deve@gmail.com
-- **Phone:** 7775990933
+Existing repository credits (preserved unchanged pending Phase 3 review): Sudarshan Sunil Hadmode, Soham Arvind Takale, Kaustubh Mudpe.
 
-## 📄 License
+## License
 
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+Licensed under the [MIT License](LICENSE).
