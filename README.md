@@ -30,10 +30,6 @@ Open `index.html` directly or serve locally:
 python -m http.server 8000
 ```
 
-## What I Learned
-
-_To be added by Sudarshan Hadmode._
-
 ## Credits
 
 Existing repository credits (preserved unchanged pending Phase 3 review): Sudarshan Sunil Hadmode, Soham Arvind Takale, Kaustubh Mudpe.
